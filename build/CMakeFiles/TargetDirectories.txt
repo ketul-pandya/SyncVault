@@ -1,0 +1,4 @@
+/home/ketul/SyncVault/build/CMakeFiles/sync_server.dir
+/home/ketul/SyncVault/build/CMakeFiles/sync_client.dir
+/home/ketul/SyncVault/build/CMakeFiles/edit_cache.dir
+/home/ketul/SyncVault/build/CMakeFiles/rebuild_cache.dir
